@@ -104,7 +104,7 @@ Emoji Legend:
 - `⭐` [NBT-Database](https://github.com/mega12345mega/NBT-Database) - Store NBT entries in an SQLite database.
 
 ### Collections
-- `⭐` `🔹 26.3` [NBT Library](https://github.com/KadTheHunter/NBT-Library) / [GitHub](https://github.com/KadTheHunter/NBT-Library) - A collection of hotbar files intended for use with Librarian.
+- `⭐` `🔹 26.3` [NBT Library](https://kadthehunter.github.io/NBT-Library/) / [GitHub](https://github.com/KadTheHunter/NBT-Library) - A collection of hotbar files intended for use with Librarian.
 - `🔹 1.21.5` [The Shulker Archives](https://kadthehunter.github.io/ShulkerArchives/) / [GitHub](https://github.com/KadTheHunter/ShulkerArchives) - A map-based collection of Kits, Items and Books.
 - `🔹 1.19.4` [The Shulker Archives - Legacy](https://kadthehunter.github.io/ShulkerArchives-Legacy/) / [GitHub](https://github.com/KadTheHunter/ShulkerArchives-Legacy) - A collection of `.nbt` files for use with NBT Editor.
 
