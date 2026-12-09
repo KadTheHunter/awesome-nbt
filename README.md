@@ -62,9 +62,9 @@ Emoji Legend:
 
 ### Websites
 - [Item Component Viewer](https://far.ddns.me/item) - Simple viewer and editor, showing components in JSON, SNBT and `/give` command format.
-- `🔸 Stale` [webNBT](https://irath96.github.io/webNBT/) / [GitHub](https://github.com/iRath96/webNBT) - An HTML5-based NBT file editor.
-- [NBT2Components](https://misode.github.io/nbt2components/) / [GitHub](https://github.com/misode/nbt2components) - A simple website to convert pre-1.20.5 NBT data to the new Component system.
 - [NBT Minifier](https://autocompressor.net/tools/nbt-minifier) / [Discord](https://discord.gg/8afxgEpxH4) - An _extremely_ experimental tool to "minify" NBT data by removing or shortening unnecessary and verbose data.
+- [NBT2Components](https://misode.github.io/nbt2components/) / [GitHub](https://github.com/misode/nbt2components) - A simple website to convert pre-1.20.5 NBT data to the new Component system.
+- `🔸 Stale` [webNBT](https://irath96.github.io/webNBT/) / [GitHub](https://github.com/iRath96/webNBT) - An HTML5-based NBT file editor.
 
 ### Software
 - `⭐` [NBT Workbench](https://github.com/RealRTTV/nbtworkbench) - The spiritual successor to NBT Studio, rewritten in Rust with many more features and support for newer versions.
@@ -80,10 +80,10 @@ Emoji Legend:
 - `⭐` [Command Generator IDE](https://command-generator-ide.dev/) - Command generator for virtually every command in Minecraft 1.21.11+, plus an Image-To-Text generator.
 - `⭐` [Command Block Assembler](https://far.ddns.me/cba/) - Assembles the given list of commands into a single command or spawn egg.
 - `⭐` [Piggo's Minecraft Converters](https://piggopotamus.github.io/index.html) - Converts Schematics, Images/GIFs, and Music into commands for items.
-- [ArmorStand (Haselkern)](https://haselkern.com/Minecraft-ArmorStand/) - Generates a summon command, to summon an armorstand in a desired pose.
-- [Minecraft 1.20.5+ Image-To-Text](https://autocompressor.net/tools/mc-image-text) - An advanced tool to convert Images to Loreart, while preserving quality and minimizing size.
 - [GamerGeeks](https://www.gamergeeks.net/apps/minecraft/) - Command/NBT generators; Very similar to MCStacker, but with a more modern look.
 - [MCUtils](https://mcutils.com/) / [Discord](https://discord.gg/HvPARrr55x) - A collection of utilities, many related to NBT.
+- [Minecraft 1.20.5+ Image-To-Text](https://autocompressor.net/tools/mc-image-text) - An advanced tool to convert Images to Loreart, while preserving quality and minimizing size.
+- [ArmorStand (Haselkern)](https://haselkern.com/Minecraft-ArmorStand/) - Generates a summon command, to summon an armorstand in a desired pose.
 - [Minetrim](https://minetrim.com/) - Armor Trim generator, with previews and `/give` commands.
 - [Misode](https://misode.github.io/) - A collection of datapack-oriented generators, several of which are useful for item-making.
 - [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) - Converts images into block blueprints with material lists, Java structure NBT and command exports.
