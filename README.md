@@ -135,6 +135,8 @@ Emoji Legend:
 
 [Contributions of any kind welcome, just follow the guidelines](contributing.md)!
 
+Discussion and suggestions happen in the awesome-nbt category on the [Kad's Flagship](https://discord.gg/gvY4rYTgMa) Discord server; issues and PRs go here on GitHub.
+
 ### Contributors
 
 [Thanks goes to these contributors](https://github.com/KadTheHunter/awesome-nbt/graphs/contributors)!
