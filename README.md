@@ -43,6 +43,7 @@ Emoji Legend:
 - `⛔` Closed Source
 - `💲` Paid
 - `🤖` Vibecoded/AI Generated
+- `🔸 <caveat>` Other caveat (Stale, Windows only, …)
 <!-- CONTENT -->
 <!-- Use tags like `🔸 Outdated` to indicate project status-->
 
