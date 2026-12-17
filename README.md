@@ -33,6 +33,9 @@ The Named Binary Tag (NBT) is a tree data structure used by Minecraft in many sa
   - [Mods](#mods-1)
   - [Software](#software-1)
   - [Collections](#collections)
+- [Development](#development)
+  - [Libraries](#libraries)
+  - [Documentation](#documentation)
 - [Communities](#communities)
   - [Minecraft Servers](#minecraft-servers)
   - [YouTube Channels](#youtube-channels)
@@ -113,6 +116,11 @@ Emoji Legend:
 - `⭐` `🔹 26.3` [NBT Library](https://kadthehunter.github.io/NBT-Library/) / [GitHub](https://github.com/KadTheHunter/NBT-Library) - A collection of hotbar files intended for use with Librarian.
 - `🔹 1.21.5` [The Shulker Archives](https://kadthehunter.github.io/ShulkerArchives/) / [GitHub](https://github.com/KadTheHunter/ShulkerArchives) - A map-based collection of Kits, Items and Books.
 - `🔹 1.19.4` [The Shulker Archives - Legacy](https://kadthehunter.github.io/ShulkerArchives-Legacy/) / [GitHub](https://github.com/KadTheHunter/ShulkerArchives-Legacy) - A collection of `.nbt` files for use with NBT Editor.
+
+## Development
+### Libraries
+
+### Documentation
 
 ## Communities
 ### Minecraft Servers
