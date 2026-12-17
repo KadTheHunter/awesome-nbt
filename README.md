@@ -138,6 +138,7 @@ Emoji Legend:
 
 ### Documentation
 - [NBT Format](https://minecraft.wiki/w/NBT_format) - Official minecraft.wiki page for the NBT Format.
+- [Data Component Format](https://minecraft.wiki/w/Data_component_format) - Official minecraft.wiki page for the Data Component Format.
 
 ## Communities
 ### Minecraft Servers
