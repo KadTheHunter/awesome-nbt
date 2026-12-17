@@ -42,6 +42,7 @@ Emoji Legend:
 - `🔹 X.X.XX` Latest version it works on
 - `⛔` Closed Source
 - `💲` Paid
+- `🤖` Vibecoded/AI Generated
 <!-- CONTENT -->
 <!-- Use tags like `🔸 Outdated` to indicate project status-->
 
