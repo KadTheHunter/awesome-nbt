@@ -39,7 +39,7 @@ The Named Binary Tag (NBT) is a tree data structure used by Minecraft in many sa
 
 Emoji Legend:
 - `⭐` Recommended/Actively Maintained
-- `🔹 X.X.XX` Latest version it works on
+- `🔹 <version>` Latest version it works on
 - `⛔` Closed Source
 - `💲` Paid
 - `🤖` Vibecoded/AI Generated
