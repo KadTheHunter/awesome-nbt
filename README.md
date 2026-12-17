@@ -60,6 +60,7 @@ Emoji Legend:
 - `⭐` [NBT Editor - NebulaJinxed Port](https://modrinth.com/mod/nbteditor-port) - A fork of NBT Editor providing immediate support for newer versions, until the original is updated.
 - `⭐` `🔹 1.21.4` [NBT Editor](https://modrinth.com/mod/nbt-editor) / [Discord](https://discord.gg/PzeYTbEZjn) - Historically one of the most popular in-game NBT Editors, with a fully featured GUI, and many useful utilities.
 - [CAD Editor](https://modrinth.com/mod/cad-editor/) - Component And Data Editor, a modern continuation of IBE.
+- [Infinity Item Editor: re](https://modrinth.com/mod/infinity-item-editor-re) - A an independent remake and modern continuation of Infinity Item Editor, 
 - `🔹 26.2` [AnkiNBT](https://modrinth.com/mod/ankinbt) / [Discord](https://discord.gg/Vy4Fu9YsnS) - Client side NBT/Component editor with a modern UI, tree-based editing and simple item creation.
 - `🔹 1.21.11` [In-Game NBTEdit Reborn](https://modrinth.com/mod/nbtedit-reborn/) / [Discord](https://discord.gg/Q6zuDWDHJV) - Edit any NBT tags in-game via a GUI. Modern continuation of In-Game NBTEdit.
 - `🔹 1.21.10` [Dynamic In-Game NBT Editor](https://modrinth.com/mod/dine/) - Update NBT for multiple Entities and Block Entities dynamically.
