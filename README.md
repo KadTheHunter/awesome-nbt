@@ -22,6 +22,7 @@ The Named Binary Tag (NBT) is a tree data structure used by Minecraft in many sa
 ## Contents
 - [Viewing & Editing](#viewing--editing)
   - [Mods](#mods)
+  - [Plugins](#plugins)
   - [Websites](#websites)
   - [Software](#software)
 - [Item/Command Generators](#itemcommand-generators)
@@ -65,6 +66,8 @@ Emoji Legend:
 - `🔹 1.20.4` [IBE Editor](https://modrinth.com/mod/ibe-editor) / [Discord](https://discord.gg/EZP83PnahG) - Simple GUI Mod to edit an item, a block or an entity in your current world.
 - `⛔` [Cactus Mod](https://modrinth.com/mod/cactus/) / [Discord](https://discord.gg/fA48RXQ6B3) - Provides tree and SNBT based NBT Editors, among other utilities.
 - `⛔` `🔹 1.21.8` [Easy NBT Editor](https://modrinth.com/mod/easy-nbt-editor) - An easy-to-use GUI based NBT Editor.
+
+### Plugins
 
 ### Websites
 - [Item Component Viewer](https://far.ddns.me/item) - Simple viewer and editor, showing components in JSON, SNBT and `/give` command format.
