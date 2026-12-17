@@ -70,6 +70,7 @@ Emoji Legend:
 - `⛔` `🔹 1.21.8` [Easy NBT Editor](https://modrinth.com/mod/easy-nbt-editor) - An easy-to-use GUI based NBT Editor.
 
 ### Plugins
+- [ItemEdit](https://modrinth.com/plugin/itemedit) - Powerful, user-friendly tool for editing and managing Minecraft items.
 
 ### Websites
 - [Item Component Viewer](https://far.ddns.me/item) - Simple viewer and editor, showing components in JSON, SNBT and `/give` command format.
