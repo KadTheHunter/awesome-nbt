@@ -129,6 +129,7 @@ Emoji Legend:
 
 ## Development
 ### Libraries
+- `🔸 Java` [ens-gijs/NBT](https://github.com/ens-gijs/NBT) - A Java implementation of the NBT protocol, including a way to implement custom tags.
 
 ### Documentation
 
