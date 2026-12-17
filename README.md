@@ -145,6 +145,7 @@ Emoji Legend:
 ## Related Tools
 - [MapartCraft](https://rebane2001.com/mapartcraft/) - Generates mapart from an image, exportable as a `.nbt` file.
 - [Minecraft-Heads](https://minecraft-heads.com/) - Database of custom minecraft player heads and armorstands.
+- [MCA Selector](https://github.com/querz/mcaselector) - Tool to select chunks from Minecraft worlds, for deletion, export, or editing of their NBT data.
 
 ## Communities
 ### Minecraft Servers
