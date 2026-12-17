@@ -95,6 +95,7 @@ Emoji Legend:
 - [Better Command Block UI](https://modrinth.com/mod/bettercommandblockui/) - Provides a more usable Command Block UI.
 - [NBT Copy](https://modrinth.com/mod/nbt-copy) - Adds a copy button for the `/data get` command output.
 - `🤖` [NBT For Give](https://modrinth.com/mod/nbt-for-give) - Copy any item as a precise /give command, inspect its components, or restore it from clipboard.
+- `🤖` [NBT2Summon](https://modrinth.com/mod/nbt2summon) - Copy mob NBT into ready-to-use Minecraft commands or into .txt or .mcfunction files.
 - `🔹 26.1.2` [Command Block IDE](https://modrinth.com/mod/command-block-ide) - Replaces the command block GUI to allow editing multiple command blocks at once.
 - `🔹 1.21.4` [CFX](https://modrinth.com/mod/cfx) - Patches certain hazardous exploits.
 - `⛔` `💲` `🔸 Windows OS Only` [Mitoky's Utility Mod](https://utilitymod.mitoky.com/) - Anti-Crash mod, with some additional utilities.
