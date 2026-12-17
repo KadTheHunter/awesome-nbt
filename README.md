@@ -132,6 +132,7 @@ Emoji Legend:
 - `🔸 Java` [ens-gijs/NBT](https://github.com/ens-gijs/NBT) - A Java implementation of the NBT protocol, including a way to implement custom tags.
 - `🔸 JavaScript` [NBTify](https://github.com/Offroaders123/NBTify) - A library to read and write NBT files on the web, inspired by Prismarine-NBT.
 - `🔸 JavaScript` [Prismarine-NBT](https://github.com/PrismarineJS/prismarine-nbt) - A JavaScript parser and serializer for NBT archives.
+- `🔸 Rust` [fastNBT](https://github.com/owengage/fastnbt) - Fast serde serializer and deserializer for Minecraft's NBT and Anvil formats.
 
 ### Documentation
 
