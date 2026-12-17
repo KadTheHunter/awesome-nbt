@@ -75,6 +75,7 @@ Emoji Legend:
 
 ### Websites
 - [Item Component Viewer](https://far.ddns.me/item) - Simple viewer and editor, showing components in JSON, SNBT and `/give` command format.
+- [Dovetail](https://offroaders123.github.io/Dovetail/) / [GitHub](https://github.com/Offroaders123/Dovetail) - A cross-platform NBT editor built on the web. 
 - [NBT Minifier](https://autocompressor.net/tools/nbt-minifier) / [Discord](https://discord.gg/8afxgEpxH4) - An _extremely_ experimental tool to "minify" NBT data by removing or shortening unnecessary and verbose data.
 - [NBT2Components](https://misode.github.io/nbt2components/) / [GitHub](https://github.com/misode/nbt2components) - A simple website to convert pre-1.20.5 NBT data to the new Component system.
 - `🔸 Stale` [webNBT](https://irath96.github.io/webNBT/) / [GitHub](https://github.com/iRath96/webNBT) - An HTML5-based NBT file editor.
