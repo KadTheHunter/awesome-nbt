@@ -137,7 +137,7 @@ Emoji Legend:
 
 ## Contributing
 
-[Contributions of any kind welcome, just follow the guidelines](contributing.md)!
+[Contributions of any kind welcome, just follow the guidelines](CONTRIBUTING.md)!
 
 Discussion and suggestions happen in the awesome-nbt category on the [Kad's Flagship](https://discord.gg/gvY4rYTgMa) Discord server; issues and PRs go here on GitHub.
 
