@@ -24,12 +24,12 @@ The Named Binary Tag (NBT) is a tree data structure used by Minecraft in many sa
   - [Mods](#mods)
   - [Websites](#websites)
   - [Software](#software)
-- [Item / Command Generators](#itemcommand-generators)
   - [Mods](#mods-2)
+- [Item/Command Generators](#itemcommand-generators)
   - [Websites](#websites-1)
 - [Quality of Life](#quality-of-life)
+- [NBT Storage/Collections](#nbt-storagecollections)
   - [Mods](#mods-3)
-- [NBT Storage / Collections](#nbt-storage--collections)
   - [Mods](#mods-1)
   - [Software](#software-1)
   - [Collections](#collections)
@@ -105,7 +105,7 @@ Emoji Legend:
 - `🔹 1.21.4` [CFX](https://modrinth.com/mod/cfx) - Patches certain hazardous exploits.
 - `⛔` `💲` `🔸 Windows OS Only` [Mitoky's Utility Mod](https://utilitymod.mitoky.com/) - Anti-Crash mod, with some additional utilities.
 
-## NBT Storage / Collections
+## NBT Storage/Collections
 ### Mods
 - `⭐` [Librarian](https://modrinth.com/mod/librarian) - Paginates the hotbar system to allow for effectively infinite item storage.
 
