@@ -137,6 +137,7 @@ Emoji Legend:
 - `🔸 Skript` [SkBee](https://github.com/ShaneBeee/SkBee) - Skript addon that aims to add more useful elements, like NBT and Block Data.
 
 ### Documentation
+- [NBT Format](https://minecraft.wiki/w/NBT_format) - Official minecraft.wiki page for the NBT Format.
 
 ## Communities
 ### Minecraft Servers
