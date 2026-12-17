@@ -35,6 +35,7 @@ The Named Binary Tag (NBT) is a tree data structure used by Minecraft in many sa
   - [Collections](#collections)
 - [Communities](#communities)
   - [Minecraft Servers](#minecraft-servers)
+  - [YouTube Channels](#youtube-channels)
 - [Follow](#follow)
 
 Emoji Legend:
