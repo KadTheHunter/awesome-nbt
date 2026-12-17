@@ -71,6 +71,7 @@ Emoji Legend:
 
 ### Plugins
 - [ItemEdit](https://modrinth.com/plugin/itemedit) - Powerful, user-friendly tool for editing and managing Minecraft items.
+- `🔹 1.18.x` [PowerNBT](https://www.spigotmc.org/resources/powernbt.9098/) / [GitHub](https://github.com/flinbein/PowerNBT) - Command-based in-game NBT editor for Bukkit servers.
 
 ### Websites
 - [Item Component Viewer](https://far.ddns.me/item) - Simple viewer and editor, showing components in JSON, SNBT and `/give` command format.
