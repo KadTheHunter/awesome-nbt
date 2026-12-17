@@ -134,6 +134,7 @@ Emoji Legend:
 - `🔸 JavaScript` [Prismarine-NBT](https://github.com/PrismarineJS/prismarine-nbt) - A JavaScript parser and serializer for NBT archives.
 - `🔸 Rust` [fastNBT](https://github.com/owengage/fastnbt) - Fast serde serializer and deserializer for Minecraft's NBT and Anvil formats.
 - `🔸 Spigot/Paper` [Item-NBT-API](https://github.com/tr7zw/Item-NBT-API) - Add custom NBT tags to Items/Tiles/Entities without NMS.
+- `🔸 Skript` [SkBee](https://github.com/ShaneBeee/SkBee) - Skript addon that aims to add more useful elements, like NBT and Block Data.
 
 ### Documentation
 
