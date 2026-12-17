@@ -103,7 +103,6 @@ Emoji Legend:
 - [ArmorStand (Haselkern)](https://haselkern.com/Minecraft-ArmorStand/) - Generates a summon command, to summon an armorstand in a desired pose.
 - [Minetrim](https://minetrim.com/) - Armor Trim generator, with previews and `/give` commands.
 - [Misode](https://misode.github.io/) - A collection of datapack-oriented generators, several of which are useful for item-making.
-- [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) - Converts images into block blueprints with material lists, Java structure NBT and command exports.
 
 ## Quality of Life
 ### Mods
@@ -143,6 +142,7 @@ Emoji Legend:
 - [mcmeta](https://github.com/misode/mcmeta) - Processed, version controlled history of Minecraft's generated data and assets.
 
 ## Related Tools
+- [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) - Converts images into block blueprints with material lists, Java structure NBT and command exports.
 - [MapartCraft](https://rebane2001.com/mapartcraft/) - Generates mapart from an image, exportable as a `.nbt` file.
 - [Minecraft-Heads](https://minecraft-heads.com/) - Database of custom minecraft player heads and armorstands.
 - [MCA Selector](https://github.com/querz/mcaselector) - Tool to select chunks from Minecraft worlds, for deletion, export, or editing of their NBT data.
