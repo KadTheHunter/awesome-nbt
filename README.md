@@ -84,6 +84,7 @@ Emoji Legend:
 - `⭐` [NBT Workbench](https://github.com/RealRTTV/nbtworkbench) - The spiritual successor to NBT Studio, rewritten in Rust with many more features and support for newer versions.
 - [NBT Studio](https://github.com/tryashtar/nbt-studio/) - A tree-based NBT Editor, the spiritual successor to NBTExplorer.
 - [jdNBTExplorer](https://codeberg.org/JakobDev/jdNBTExplorer) - A minimal tree-based NBT Editor, inspired by NBTExplorer.
+- `🔸 Stale` [NBT Explorer](https://github.com/jaquadro/nbtexplorer) - Graphical NBT editor for all Minecraft NBT data sources.
 
 ## Item/Command Generators
 ### Mods
