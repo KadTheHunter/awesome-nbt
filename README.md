@@ -143,6 +143,7 @@ Emoji Legend:
 - [mcmeta](https://github.com/misode/mcmeta) - Processed, version controlled history of Minecraft's generated data and assets.
 
 ## Related Tools
+- [MapartCraft](https://rebane2001.com/mapartcraft/) - Generates mapart from an image, exportable as a `.nbt` file.
 
 ## Communities
 ### Minecraft Servers
