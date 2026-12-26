@@ -142,6 +142,7 @@ Emoji Legend:
 - [mcmeta](https://github.com/misode/mcmeta) - Processed, version controlled history of Minecraft's generated data and assets.
 
 ## Related Tools
+- [ImageToBlocks](https://imagetoblocks.com/image-to-minecraft-pixel-art/) - Converts images into block layouts, with options for floor/wall alignment, material lists, and various exports.
 - [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) - Converts images into block blueprints with material lists, Java structure NBT and command exports.
 - [MapartCraft](https://rebane2001.com/mapartcraft/) - Generates mapart from an image, exportable as a `.nbt` file.
 - [Minecraft-Heads](https://minecraft-heads.com/) - Database of custom minecraft player heads and armorstands.
